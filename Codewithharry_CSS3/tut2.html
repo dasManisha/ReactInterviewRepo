@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+        *{
+            background-color: antiquewhite;
+            box-sizing: border-box;
+        }
+      .container {
+        display: flex;
+        flex-direction: row;
+        /* border: 4px solid red; */
+        background-color: antiquewhite;
+        height: 500px;
+       
+        margin: 0px;
+        padding: 0px;
+      }
+      .photos {
+        border: 2px solid rgb(223, 119, 15);
+        width: 250px;
+        height: 250px;
+        margin: 5px 5px;
+      }
+      .photos img {
+        width: 250px;
+        height: 250px;
+      }
+      #photo2 {
+        position: relative;
+        top: 61px;
+        right: 103px;
+      }
+      #photo3 {
+        position: relative;
+        top: 119px;
+        right: 216px;
+      }
+      .aside-into{
+        background-color: rgba(250, 235, 215, 0.641);
+        
+        margin: 4px 4px;
+        padding: 10px 4px;
+       border: 2px solid rgb(231, 231, 218);
+       border-radius: 35px ;
+       line-height: 40px;
+       order: 4;
+         
+      }
+      
+      .aside-into h1 p{
+
+        text-align: center;
+        order: 4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="photos" id="photo1">
+        <img
+          src="https://images.unsplash.com/photo-1658081111999-7a79a3f6b0b7?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80"
+          alt=""
+          srcset=""
+        />
+      </div>
+      <div class="photos" id="photo2">
+        <img
+          src="https://images.unsplash.com/photo-1661945466136-34b8461277d1?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1332&q=80"
+          alt=""
+          srcset=""
+        />
+      </div>
+      <div class="photos" id="photo3">
+        <img
+          src="https://images.unsplash.com/photo-1657214059153-4652d058965f?ixlib=rb-1.2.1&ixid=MnwxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1073&q=80"
+          alt=""
+          srcset=""
+        />
+      </div>
+      <aside class="aside-into">
+        <div class="heading">
+        <h1>Welcome to natura gallary</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, facilis illo voluptatem nobis similique tempore beatae magni distinctio pariatu </p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti architecto, consequuntur nostrum in ipsa mollitia saepe? Libero asperiores aliquid ad!</p>
+    </div>
+    </aside>
+   
+</div>
+  </body>
+</html>

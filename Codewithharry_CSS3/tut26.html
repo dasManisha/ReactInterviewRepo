@@ -1,0 +1,96 @@
+<!--1. Flexbox is a one-dimensional layout method for laying out items in rows or columns -->
+<!-- 2.Css flexbox is a better way to alig items into a container. -->
+<!-- 3.flexbox = flexible + box -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+
+    <style>
+        .container{
+            height: 344px;
+            width: 100%;
+            border: 2px solid black;
+           
+            /* Initialize the container as a flex box */
+            display: flex;
+            /* flex properties for flex container */
+
+            /* Default value of flex-direction is row */
+            flex-direction: row;
+            /* flex-direction: column;
+            flex-direction: row-reverse;
+            flex-direction: column-reverse; */
+
+            /* Default value of flex-direction is no-wrap */
+            /* flex-wrap: wrap;
+            flex-wrap: wrap-reverse; */
+
+            /* This is a shorthand for flex-direction: and flex-wrap */
+            /* flex-flow: row-reverse wrap */
+            
+
+            /* justify-content will justify the content in horizontal direction */
+            /* justify-content: center;
+            justify-content: space-between;
+            justify-content: space-evenly;
+            justify-content: space-around; */
+
+
+           /* justify-content will justify the content in vertical direction */
+            /* align-items: center;
+             align-items: flex-end;
+            align-items: flex-start;
+            align-items: stretch; */ 
+        }
+        .item{
+           
+            width: 200px;
+            height: 200px;
+            background-color: brown;
+            border: 2px solid lightgray;
+            padding: 10px;
+            margin: 4px;
+        }
+
+        #item-1{
+            /* Flex properties for a flex item */
+            /* Higher the order, later it shows up in the contaainer */
+            order:4
+            /* flex-grow: 2;
+            flex-shrink: 2; */
+        }
+        #item-2{
+            /* order:10; */
+            /* flex-grow: 3;
+            flex-shrink: 3; */
+            flex-basis: 260px;
+            /* when flex-direction is set to row flex-basis : will control width */
+             /* when flex-direction is set to column flex-basis : will control height */
+        }
+        #item-3{
+            /* order:40; */
+            /* flex-grow: 5; */
+            /* flex: 2 2 344px;   */
+            /* shorthand : flex-grow flex-shrink flexk basis */
+            align-self: flex-start;
+            align-self: flex-end;
+            align-self: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Flexbox Tutorial</h1>
+    <div class="container">
+        <div class="item" id="item-1">This is first-box</div>
+        <div class="item" id="item-2">This is second-box</div>
+        <div class="item" id="item-3">This is third-box</div>
+        <!-- <div class="item" id="item-4">This is forth-box</div>
+        <div class="item" id="item-5">This is fifth-box</div>
+        <div class="item" id="item-6">This is sixth-box</div> -->
+    </div>
+</body>
+</html>

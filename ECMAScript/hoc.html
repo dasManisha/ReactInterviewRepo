@@ -1,0 +1,36 @@
+import "./styles.css";
+import { useState } from "react";
+export default function App() {
+  return (
+    <div className="App">
+      <HOCred cmp={Counter} />
+      <HOCgreen cmp={Counter} />
+    </div>
+  );
+}
+const HOCred = (props) => {
+  return (
+    <h2 style={{ backgroundColor: "red", width: 100 }}>
+      Red
+      <props.cmp />
+    </h2>
+  );
+};
+
+const HOCgreen = (props) => {
+  return (
+    <h2 style={{ backgroundColor: "green", width: 100 }}>
+      <props.cmp />
+    </h2>
+  );
+};
+
+const Counter = () => {
+  const [count, setCounter] = useState(0);
+  return (
+    <>
+      <h3>{count}</h3>
+      <button onClick={() => setCounter(count + 1)}>update</button>
+    </>
+  );
+};

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selectors in Css</title>
+
+    <style>
+        /* element selector */
+        p{
+            border: red solid 2px;
+        }
+        /* id selector */
+        #first{
+            color: red;
+            
+        }
+        /* class selector */
+        .redElement{
+            background-color: yellow;
+        }
+        /* group selector */
+        footer, span{
+           background-color: pink;
+        }
+    </style>
+  </head>
+  <body>
+    <h3>Css selectors</h3>
+    <p id="first"> 
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+    </p>
+    <p id="secondPara" class="redElement bgBlue">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+      </p>
+    <div>
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          </p>
+          <span>this is span</span>
+    </div>
+    <footer>This is footer</footer>
+  </body>
+</html>

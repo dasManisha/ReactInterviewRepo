@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+    *{
+      box-sizing: border-box;
+    }
+       
+      header {
+        position: sticky;
+        top: 0px;
+      }
+      .navbar {
+        background-color: rgb(212, 179, 179);
+      }
+
+      .navbar ul {
+        overflow: auto;
+      }
+      .navbar li {
+        list-style: none;
+        float: left;
+        padding: 19px 20px;
+      }
+      .navbar li a {
+        text-decoration: none;
+        color: rgb(243, 237, 237);
+        padding: 4px 4px;
+      }
+      .navbar li a:hover {
+        border: 1px solid rosybrown;
+      }
+      .search {
+        float: right;
+        margin: 11px 184px;
+      }
+      #search-input {
+        border-radius: 5px;
+        padding: 6px 57px;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      }
+      .section-body {
+        display: flex;
+        height: 50%;
+        width: 50%;
+        margin: 0px;
+        /* border: 2px solid red; */
+      }
+      .photo-div {
+        flex-direction: column;
+      }
+      .photo-div img {
+        width: 636px;
+        height: 400px;
+        margin: 1px 0px;
+      }
+      .photo-div h3{
+      text-align: justify;
+      }
+      .photo-div p{
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Customer</a></li>
+          <li><a href="#">Services</a></li>
+
+          <div class="search">
+            <input
+              type="text"
+              name="search"
+              id="search-input"
+              placeholder="search the website"
+            />
+
+          </div>
+        </ul>
+      </nav>
+    </header>
+    <section class="section-body">
+      <div class="photo-div">
+        <h3>
+          MULTIPLE COLORS RED BLUE GOLD GREEN PINK MATTE SATIN CHROME VINYL CAR
+          WRAP FILM STICKER DECAL BUBBLE FREE CAR WRAPPING VINYL
+        </h3>
+        <p>Product Name: Car Wrapping Vinyl Film Ice Chrome
+            Size: 1.52*18m
+            Color: Black,Grey,Red,Yellow,Green,Blue,Purple,Orange etc.
+            Package: Standard Export Carton
+            Application: Car Color Changing/laptop/cell phone,car body decoration
+            </p>
+        
+        <img
+          src="https://cdn-daamg.nitrocdn.com/JMDCSDspODrwdzPEpxOJzzxLiDAhyWMx/assets/static/optimized/rev-9379334/wp-content/uploads/2022/08/CL-MS-06-2.jpg"
+          alt="matt car image"
+        />
+      </div>
+    </section>
+  </body>
+</html>

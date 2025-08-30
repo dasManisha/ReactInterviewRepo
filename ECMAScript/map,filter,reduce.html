@@ -1,0 +1,25 @@
+<!-- Array map method -->  returns a array
+
+let arr = [45,23,21]
+const a = arr.map((value,index,arr)=>{
+    console.log(value,index,arr)
+    return value + index 
+    <!-- +1 -->
+})
+console.log(a)
+
+<!-- Array filter method --> returns a array
+let arr = [45,23,21]
+const a2 = arr.filter((value,index,arr)=>{
+return value>23
+
+})
+console.log(a2)
+
+<!-- Array reduce method --> returns a value
+let arr = [1,2,3,4,1,2]
+const arr1 = arr.reduce((h1,h2)=>{
+return (h1+h2);
+
+})
+console.log(arr1)

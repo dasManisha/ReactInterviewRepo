@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo selectors & more designing</title>
+
+    <style>
+      .container {
+        border: 2px solid red;
+        background-color: yellow;
+        margin: 34px auto;
+        padding: 34px;
+        width: 566px;
+      }
+      .btn{
+        font-weight: bold;
+        background-color: rgb(200, 182, 185);
+        padding:6px;
+        border: none;
+        cursor:pointer;
+        font-size:13px;
+        border-radius:4px;
+      }
+      a{
+        text-decoration:none;
+        color:black;
+      }
+      a:hover{
+        
+        background-color: rgb(203, 203, 64);
+      }
+      a:visited{
+        background-color:blue;
+      }
+      a:active{
+        background-color: aliceblue;
+      }
+      .btn:hover{
+        background-color: bisque;
+        border: 3px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container" id="cont1">
+      <h3>This is my heading</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime est
+        accusamus corrupti laboriosam fuga pariatur cupiditate mollitia dolorem
+        architecto, iusto ipsam amet a tenetur blanditiis voluptates expedita
+        magni eum facilis explicabo, rem assumenda quo.
+        <a href="https://google.com" class="btn">read more</a>
+        <button type="button" class="btn">Contact us</button>
+      </p>
+    </div>
+  </body>
+</html>
